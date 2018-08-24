@@ -16,6 +16,6 @@ Welcome to the Awesome-conferences wiki!
    - 2019
 - Software reliability
    - 2019
-     [IEEE DSN], CCF B Class, deadline: Dec 7, 2018   
+     [IEEE DSN](http://www.dsn.org/cfpapers.html), CCF B Class, deadline: Dec 7, 2018   
 - Security 
    - 2019
